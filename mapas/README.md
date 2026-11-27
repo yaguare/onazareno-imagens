@@ -55,3 +55,10 @@ Se carga en el sitio con la ability `enlaces-iluminados/cargar-mapa` usando la U
 - Exportar: `python3 exportar_json.py fuentes/mapa-enlaces-iluminados-horoscopo777.xlsx horoscopo777.json <version> horoscopo777.com.br` y después subir `tope` a **130** en el JSON (los anuales por signo 2028 llegan a ~90 marcas: 12 mensuales, fechas del calendario, casas y signos; con 90 se cortaba el "Veja também").
 - Familias: signos `signo-{signo}`, fechas -> "nascidos em" (slugs reales, con `nascidos-en` de Libra, `1o-de-julho` y el 6 de janeiro en `signo-capricornio-…`), casas `casa-{n}-astrologia` y `casas-astrologicas`, pilar de planetas, signos do zodíaco, data de nascimento, series por signo (amor, personalidade, homem, mulher, comunicação, como tratar, horóscopo de hoje), compatibilidades y ascendentes existentes, horóscopos 2027 y 2028 por título.
 - Futuros (compromiso de slug): `horoscopo-{signo}-{mes}-2028` y `horoscopo-do-amor-{signo}-2028`.
+
+## jesuslodijo.org
+- Fuente editable: `fuentes/generar_mapa_jesuslodijo.py` (castellano neutro; sin hoja: la lista `FILAS` es la fuente).
+- Generar: `python3 generar_mapa_jesuslodijo.py <version>` (escribe `jesuslodijo.json`).
+- Regla de Daniel (26/11/2026): el slug es SIEMPRE el título completo pasado a slug; por eso cada fila es un título y el slug sale de él. El título de un post futuro queda fijado al entrar en el mapa.
+- Cada 30 posts se proponen los títulos de los 30 siguientes, Daniel los aprueba y se agregan a `FILAS`.
+- Mapa `2026-11-26.1`: 6 posts existentes (IDs 26, 27, 39-42) + 30 futuros aprobados el 26/11/2026 (historias, bosquejos, para el culto, palabras de Jesús).
