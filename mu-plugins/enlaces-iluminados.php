@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Enlaces iluminados
  * Description: Índice de uma série de posts (1-150, capítulos, códigos...) em que cada item vira link FIXO no conteúdo da página no momento em que o post correspondente é publicado. Uso: [enlaces_iluminados slug="salmo-{n}" desde="1" hasta="150"] numa página.
- * Version: 1.3.3
+ * Version: 1.4.0
  *
  * Como funciona
  * - A configuração fica no próprio shortcode, dentro da página (o mesmo arquivo serve para qualquer site).
@@ -53,6 +53,8 @@
  *   - (1.3.3) Correção: os títulos h1-h6 não ficavam protegidos (a regex usava \1 em vez do grupo
  *     do número do título). Agora nada se marca dentro de h1-h6, e as marcas que já houver ali
  *     são tiradas ao salvar (fica só o texto), igual às zonas "ei-nao".
+ *   - (1.4.0) Pares nas listas: se o slug "x-a-y-b" não existe, a lista procura "x-b-y-a"
+ *     (ex.: "Tauro y Aries" liga em compatibilidad-aries-y-tauro). Sem mudar os shortcodes.
  */
 if (!defined('ABSPATH')) exit;
 
@@ -158,6 +160,23 @@ function ei_montar($a) {
             array_merge([sanitize_key($a['tipo'])], $lote)
         ));
         foreach ($rows as $r) $links[$r->post_name] = get_permalink((int) $r->ID);
+    }
+
+    // 1.4.0: pares "x-a-y-b" (compatibilidades) — se o slug não existe, tenta a ordem invertida "x-b-y-a".
+    $inv = [];
+    foreach ($slugs as $s) {
+        if (!isset($links[$s]) && preg_match('/^(.+)-([a-z0-9]+)-y-([a-z0-9]+)$/', $s, $m) && $m[2] !== $m[3]) {
+            $inv[$m[1] . '-' . $m[3] . '-y-' . $m[2]] = $s;
+        }
+    }
+    if ($inv) {
+        $lote = array_keys($inv);
+        $ph   = implode(',', array_fill(0, count($lote), '%s'));
+        $rows = $wpdb->get_results($wpdb->prepare(
+            "SELECT ID, post_name FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_type = %s AND post_name IN ($ph)",
+            array_merge([sanitize_key($a['tipo'])], $lote)
+        ));
+        foreach ($rows as $r) $links[$inv[$r->post_name]] = get_permalink((int) $r->ID);
     }
 
     $total = count($itens);
