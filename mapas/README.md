@@ -62,3 +62,9 @@ Se carga en el sitio con la ability `enlaces-iluminados/cargar-mapa` usando la U
 - Regla de Daniel (26/11/2026): el slug es SIEMPRE el título completo pasado a slug; por eso cada fila es un título y el slug sale de él. El título de un post futuro queda fijado al entrar en el mapa.
 - Cada 30 posts se proponen los títulos de los 30 siguientes, Daniel los aprueba y se agregan a `FILAS`.
 - Mapa `2026-11-26.1`: 6 posts existentes (IDs 26, 27, 39-42) + 30 futuros aprobados el 26/11/2026 (historias, bosquejos, para el culto, palabras de Jesús).
+
+## jugamos.us
+- Fuente editable: `fuentes/generar_mapa_jugamos.py` (castellano neutro; sin hoja: la lista `FILAS` es la fuente, con slug explícito).
+- Exportar: `python3 fuentes/generar_mapa_jugamos.py <version>` -> `jugamos.json` (tope 30).
+- Solo la sección "Preguntas de la Biblia" (categoría 14), aprobada por Daniel el 02/12/2026: los 12 posts existentes (IDs 79-84 y 104-109) y 6 futuros con slug comprometido (`preguntas-biblicas-de-navidad`, `-del-libro-de-genesis`, `-sobre-la-familia`, `-del-apocalipsis`, `-del-nuevo-testamento`, `-del-libro-de-hechos`). Exámenes de manejo, afuera por ahora.
+- El plugin no marca dentro de `<script>`: las preguntas del motor jugamos-quiz (JSON) nunca se marcan, solo la intro y el párrafo de fuente.

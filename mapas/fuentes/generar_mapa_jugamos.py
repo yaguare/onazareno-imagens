@@ -1,0 +1,55 @@
+"""Mapa de Enlaces iluminados de jugamos.us (castellano neutro, audiencia hispana de EE. UU.).
+
+Una fila por post, existente o futuro: (slug, [formas]). El slug es un compromiso:
+el post futuro lleva exactamente ese slug. Aprobado por Daniel el 02/12/2026.
+Solo la sección "Preguntas de la Biblia" (categoría 14). Los exámenes de manejo
+quedan afuera por ahora.
+
+Ojo: el plugin no marca dentro de <script>, así que las preguntas del motor
+jugamos-quiz (JSON) nunca se marcan; solo la intro y el párrafo de fuente.
+
+Uso: python3 generar_mapa_jugamos.py <version>  -> escribe ../jugamos.json
+"""
+import json, sys, os
+
+FILAS = [
+    # existentes (IDs 79-84, primera tanda)
+    ("preguntas-de-la-biblia-con-respuestas", ["preguntas de la Biblia con respuestas", "100 preguntas de la Biblia"]),
+    ("preguntas-biblicas-para-adultos", ["preguntas bíblicas para adultos"]),
+    ("preguntas-biblicas-para-jovenes", ["preguntas bíblicas para jóvenes"]),
+    ("preguntas-biblicas-dificiles", ["preguntas bíblicas difíciles"]),
+    ("preguntas-biblicas-para-mujeres", ["mujeres de la Biblia", "preguntas bíblicas para mujeres"]),
+    ("preguntas-capciosas-de-la-biblia", ["preguntas capciosas de la Biblia"]),
+    # existentes (IDs 104-109, temáticos)
+    ("preguntas-de-personajes-biblicos", ["personajes bíblicos", "personajes de la Biblia"]),
+    ("preguntas-biblicas-del-antiguo-testamento", ["Antiguo Testamento"]),
+    ("preguntas-biblicas-sobre-jesus", ["vida de Jesús", "Jesús"]),
+    ("preguntas-biblicas-del-libro-de-exodo", ["libro de Éxodo", "Éxodo", "Moisés"]),
+    ("preguntas-biblicas-del-libro-de-mateo", ["evangelio de Mateo", "libro de Mateo"]),
+    ("preguntas-biblicas-del-libro-de-numeros", ["libro de Números"]),
+    # futuros (slug comprometido)
+    ("preguntas-biblicas-de-navidad", ["nacimiento de Jesús", "Navidad"]),
+    ("preguntas-biblicas-del-libro-de-genesis", ["libro de Génesis", "Génesis", "arca de Noé"]),
+    ("preguntas-biblicas-sobre-la-familia", ["familia en la Biblia", "matrimonio en la Biblia"]),
+    ("preguntas-biblicas-del-apocalipsis", ["Apocalipsis"]),
+    ("preguntas-biblicas-del-nuevo-testamento", ["Nuevo Testamento"]),
+    ("preguntas-biblicas-del-libro-de-hechos", ["Hechos de los Apóstoles", "libro de los Hechos"]),
+]
+
+
+def main(version):
+    entradas, vistos = [], {}
+    for slug, formas in FILAS:
+        for f in formas:
+            if f in vistos and vistos[f] != slug:
+                raise SystemExit(f'Forma duplicada: {f!r} -> {vistos[f]} y {slug}')
+            vistos[f] = slug
+            entradas.append([f, slug])
+    out = {"sitio": "jugamos.us", "version": version, "tope": 30, "entradas": entradas}
+    dest = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'jugamos.json')
+    json.dump(out, open(dest, 'w', encoding='utf-8'), ensure_ascii=False)
+    print(len({s for _, s in entradas}), 'slugs,', len(entradas), 'formas ->', dest)
+
+
+if __name__ == '__main__':
+    main(sys.argv[1] if len(sys.argv) > 1 else '0')
