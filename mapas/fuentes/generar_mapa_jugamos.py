@@ -4,7 +4,7 @@ Una fila por post, existente o futuro: (slug, [formas]). El slug es un compromis
 el post futuro lleva exactamente ese slug. Aprobado por Daniel el 02/12/2026.
 Sección "Preguntas de la Biblia" (categoría 14) y, desde la versión 2026-12-03.1,
 la serie "Cultura general" (subcategorías 15 ciencia, 16 geografía, 17 historia),
-en un bloque separado. Los exámenes de manejo quedan afuera por ahora.
+en un bloque separado; desde 2026-12-03.2, la segunda tanda de geografía. Los exámenes de manejo quedan afuera por ahora.
 
 Ojo: el plugin no marca dentro de <script>, así que las preguntas del motor
 jugamos-quiz (JSON) nunca se marcan; solo la intro y el párrafo de fuente.
@@ -43,6 +43,18 @@ FILAS = [
     ("paises-y-capitales-de-america-latina", ["capitales de América Latina", "países y capitales"]),
     ("preguntas-de-historia-universal", ["historia universal"]),
     ("preguntas-sobre-la-revolucion-francesa", ["Revolución francesa"]),
+
+    # ---- Geografía, segunda tanda (agendada del 14 al 16/12/2026), desde 2026-12-03.2 ----
+    # Formas largas a propósito: la intro de cada post va sin enlaces (decisión de Daniel).
+    ("rios-de-espana", ["ríos de España"]),
+    ("rios-de-europa", ["ríos de Europa"]),
+    ("rios-de-america-del-norte", ["ríos de América del Norte"]),
+    ("rios-de-america-del-sur", ["ríos de América del Sur"]),
+    ("mares-del-mundo", ["mares del mundo", "mares y océanos del mundo"]),
+    ("fronteras-entre-paises", ["fronteras entre países", "límites entre países"]),
+    ("volcanes", ["volcanes del mundo"]),
+    ("cordillera-de-los-andes", ["cordillera de los Andes"]),
+    ("montanas-de-america", ["montañas de América"]),
 ]
 
 
