@@ -2,8 +2,9 @@
 
 Una fila por post, existente o futuro: (slug, [formas]). El slug es un compromiso:
 el post futuro lleva exactamente ese slug. Aprobado por Daniel el 02/12/2026.
-Solo la sección "Preguntas de la Biblia" (categoría 14). Los exámenes de manejo
-quedan afuera por ahora.
+Sección "Preguntas de la Biblia" (categoría 14) y, desde la versión 2026-12-03.1,
+la serie "Cultura general" (subcategorías 15 ciencia, 16 geografía, 17 historia),
+en un bloque separado. Los exámenes de manejo quedan afuera por ahora.
 
 Ojo: el plugin no marca dentro de <script>, así que las preguntas del motor
 jugamos-quiz (JSON) nunca se marcan; solo la intro y el párrafo de fuente.
@@ -34,6 +35,14 @@ FILAS = [
     ("preguntas-biblicas-del-apocalipsis", ["Apocalipsis"]),
     ("preguntas-biblicas-del-nuevo-testamento", ["Nuevo Testamento"]),
     ("preguntas-biblicas-del-libro-de-hechos", ["Hechos de los Apóstoles", "libro de los Hechos"]),
+
+    # ---- Cultura general, primera tanda (agendada desde el 13/12/2026) ----
+    ("preguntas-sobre-el-cuerpo-humano", ["cuerpo humano"]),
+    ("preguntas-sobre-el-sistema-solar", ["sistema solar"]),
+    ("preguntas-de-animales", ["preguntas de animales", "reino animal"]),
+    ("paises-y-capitales-de-america-latina", ["capitales de América Latina", "países y capitales"]),
+    ("preguntas-de-historia-universal", ["historia universal"]),
+    ("preguntas-sobre-la-revolucion-francesa", ["Revolución francesa"]),
 ]
 
 
