@@ -33,7 +33,7 @@ FILAS = [
     ("Bosquejo de las 7 palabras de Jesús en la cruz", ["bosquejo de las 7 palabras", "bosquejo de las siete palabras"]),
     ("Historia de Rut y Noemí: resumen y enseñanza del libro de Rut", ["Rut y Noemí", "libro de Rut", "historia de Rut"]),
     ("Las bodas de Caná: el primer milagro de Jesús (Juan 2:1-11)", ["bodas de Caná"]),
-    ("Historia de Jonás: resumen y significado del libro de Jonás", ["libro de Jonás", "historia de Jonás", "Jonás"]),
+    ("Historia de Jonás: resumen y significado del libro de Jonás", ["libro de Jonás", "historia de Jonás", "profeta Jonás"]),
     ("Prédicas para mujeres cristianas: bosquejos y temas bíblicos", ["prédicas para mujeres", "predicaciones para mujeres", "bosquejos para mujeres"]),
     ("Bosquejo de la mujer samaritana: el agua viva (Juan 4:1-42)", ["mujer samaritana"]),
     ("Historia de Elías: el profeta del Carmelo (1 Reyes 17-19)", ["profeta Elías", "historia de Elías", "Elías"]),
