@@ -263,6 +263,7 @@ for k, nom, f, nota in [
     add("Aspectos", "Aspecto", nom, f, f"{k}-na-astrologia", A, nota)
 
 # ---------- Conceitos ----------
+SLUG_CONCEITO = {"mapa-astral": "mapa-astral-completo-guia-para-iniciantes"}  # post 22357 (05/12/2026, slug con todas las palabras del título)
 for k, nom, f, nota in [
     ("mapa-astral", "Mapa astral", ["mapa astral", "mapas astrais", "mapa natal", "carta natal",
                                     "Mapa Astral", "mapa de nascimento"], ""),
@@ -292,7 +293,7 @@ for k, nom, f, nota in [
     ("sinastria", "Sinastria", ["sinastria", "Sinastria", "mapa de sinastria"], ""),
     ("mapa-composto", "Mapa composto", ["mapa composto", "mapas compostos"], ""),
 ]:
-    add("Conceitos", "Conceito", nom, f, k, A, nota)
+    add("Conceitos", "Conceito", nom, f, SLUG_CONCEITO.get(k, k), A, nota)
 
 # ---------- Workbook ----------
 wb = Workbook()
