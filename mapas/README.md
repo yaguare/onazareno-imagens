@@ -68,3 +68,9 @@ Se carga en el sitio con la ability `enlaces-iluminados/cargar-mapa` usando la U
 - Exportar: `python3 fuentes/generar_mapa_jugamos.py <version>` -> `jugamos.json` (tope 30).
 - Solo la sección "Preguntas de la Biblia" (categoría 14), aprobada por Daniel el 02/12/2026: los 12 posts existentes (IDs 79-84 y 104-109) y 6 futuros con slug comprometido (`preguntas-biblicas-de-navidad`, `-del-libro-de-genesis`, `-sobre-la-familia`, `-del-apocalipsis`, `-del-nuevo-testamento`, `-del-libro-de-hechos`). Exámenes de manejo, afuera por ahora.
 - El plugin no marca dentro de `<script>`: las preguntas del motor jugamos-quiz (JSON) nunca se marcan, solo la intro y el párrafo de fuente.
+
+## puzzlebanana.com/us
+- Fuente editable: `fuentes/generar_mapa_puzzlebanana_us.py` (inglés de EE. UU.; la lista `FILAS` es la fuente, con slug explícito; un slug por quiz o test).
+- Exportar: `python3 fuentes/generar_mapa_puzzlebanana_us.py <version>` -> `puzzlebanana-us.json` (tope 30).
+- Aprobado por Daniel el 09/12/2026 (mapa + grillas en un hub). Las preguntas (`div.bq-item`), los tests (`div.bt-item`, `div.bt-result`) y el juego de mapa (`div.pbm`) llevan `ei-nao`: solo se marcan la intro y los párrafos de "How the quiz works" / "How the scoring works".
+- Al sumar una tanda: agregar sus filas a `FILAS`, versión nueva, push, `cargar-mapa` con el hash y `marcar-posts` sobre la tanda.
