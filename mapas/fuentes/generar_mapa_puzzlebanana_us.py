@@ -54,7 +54,7 @@ FILAS = [
     ("book-trivia-questions", ["book trivia", "literature quiz"]),
     ("dinosaur-quiz", ["dinosaurs"]),
     # ---- tanda 3 ----
-    ("new-york-trivia", ["Empire State", "New York State"]),
+    ("new-york-trivia", ["New York State"]),  # "Empire State" no: choca con Empire State Building (Percy Jackson)
     ("frozen-trivia", ["Frozen", "Arendelle"]),
     ("star-wars-trivia", ["Star Wars"]),
     ("bible-trivia", ["Bible"]),
