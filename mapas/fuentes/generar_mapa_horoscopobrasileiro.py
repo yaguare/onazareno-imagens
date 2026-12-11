@@ -12,6 +12,7 @@ Familias (slugs reales del sitio, 08/11/2026):
   horoscopo-do-amor-2027, horoscopo-do-amor-{signo}-2027.
 - horóscopos 2028: previsoes-horoscopo-2028, horoscopo-{mes}-2028, horoscopo-{signo}-2028,
   horoscopo-{signo}-{mes}-2028, horoscopo-do-amor-2028, horoscopo-do-amor-{signo}-2028.
+- elementos: signos-de-fogo, signos-de-terra, signos-de-ar, signos-de-agua (cat. Astrologia, 11/12/2026).
 Futuros (slug fijo = compromiso): lua-nova, lua-cheia; nascidos-em-3/4-de-setembro (pendientes).
 """
 from openpyxl import Workbook
@@ -66,6 +67,13 @@ for k, S, gent in SIGNOS:
     add("Signos", "Pilar do signo", f"Signo {S}",
         [S, f"signo de {S}", f"Signo de {S}", f"signo {S}", f"Signo {S}"] + gent,
         f"signo-{k}", "Mayúsculas exactas: \"câncer\", \"touro\", \"peixes\", \"libra\" en minúscula no se marcan.")
+
+# ---------- Elementos (11/12/2026: posts programados del 14 al 17 de dezembro) ----------
+for k, E, e in [("fogo", "Fogo", "fogo"), ("terra", "Terra", "terra"), ("ar", "Ar", "ar"), ("agua", "Água", "água")]:
+    add("Signos", "Elemento", f"Signos de {E}",
+        [f"signos de {E}", f"Signos de {E}", f"signos de {e}", f"signo de {E}", f"signos do elemento {E}",
+         f"elemento {E}", f"Elemento {E}"],
+        f"signos-de-{k}", "Cat. Astrologia.")
 
 # ---------- Planetas (existentes) ----------
 add("Planetas", "Pilar", "Os planetas astrológicos",
