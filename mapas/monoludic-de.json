@@ -1,0 +1,523 @@
+{
+"version": "2026-12-13.1",
+"sitio": "monoludic.com/de",
+"tope": 10,
+"entradas": [
+[
+"Flaggenquiz",
+"flaggenquiz"
+],
+[
+"Flaggen der Welt",
+"flaggenquiz"
+],
+[
+"Hauptstädten der Welt",
+"hauptstaedte-quiz"
+],
+[
+"Hauptstädte-Quiz",
+"hauptstaedte-quiz"
+],
+[
+"Bundesländern",
+"bundeslaender-quiz"
+],
+[
+"deutschen Bundesländern",
+"bundeslaender-quiz"
+],
+[
+"Bundesländer-Quiz",
+"bundeslaender-quiz"
+],
+[
+"Länderquiz",
+"laenderquiz"
+],
+[
+"Ländern der Welt",
+"laenderquiz"
+],
+[
+"Deutschland-Quiz",
+"deutschland-quiz"
+],
+[
+"Flaggen Europas",
+"europaeische-flaggen-quiz"
+],
+[
+"Flaggenrunden zu Europa",
+"europaeische-flaggen-quiz"
+],
+[
+"europäischen Hauptstädten",
+"europaeische-hauptstaedte-quiz"
+],
+[
+"Europas Hauptstädten",
+"europaeische-hauptstaedte-quiz"
+],
+[
+"Hauptstädten Europas",
+"europaeische-hauptstaedte-quiz"
+],
+[
+"Schweizer Kantonen",
+"schweizer-kantone-quiz"
+],
+[
+"Schweizer Kantone",
+"schweizer-kantone-quiz"
+],
+[
+"EU-Ländern",
+"eu-laender-quiz"
+],
+[
+"Flüssen Deutschlands",
+"fluesse-deutschland-quiz"
+],
+[
+"deutschen Flüssen",
+"fluesse-deutschland-quiz"
+],
+[
+"Flaggen Amerikas",
+"flaggen-amerika-quiz"
+],
+[
+"Hauptstädten Asiens",
+"hauptstaedte-asien-quiz"
+],
+[
+"Österreichs Bundesländern",
+"oesterreich-bundeslaender-quiz"
+],
+[
+"Bundesländern Österreichs",
+"oesterreich-bundeslaender-quiz"
+],
+[
+"Kontinenten",
+"kontinente-quiz"
+],
+[
+"Kontinente-Quiz",
+"kontinente-quiz"
+],
+[
+"deutschen Städten",
+"deutsche-staedte-quiz"
+],
+[
+"Flaggen Asiens",
+"flaggen-asien-quiz"
+],
+[
+"Hauptstädten Afrikas",
+"hauptstaedte-afrika-quiz"
+],
+[
+"Schweiz-Quiz",
+"schweiz-quiz"
+],
+[
+"zur Schweiz",
+"schweiz-quiz"
+],
+[
+"Europa-Quiz",
+"europa-quiz"
+],
+[
+"zu Europa",
+"europa-quiz"
+],
+[
+"Gebirgen Deutschlands",
+"gebirge-deutschland-quiz"
+],
+[
+"Flaggen Afrikas",
+"flaggen-afrika-quiz"
+],
+[
+"Hauptstädten Amerikas",
+"hauptstaedte-amerika-quiz"
+],
+[
+"Österreich-Quiz",
+"oesterreich-quiz"
+],
+[
+"zu Österreich",
+"oesterreich-quiz"
+],
+[
+"Bergen der Welt",
+"berge-der-welt-quiz"
+],
+[
+"Flüssen der Welt",
+"fluesse-der-welt-quiz"
+],
+[
+"US-Bundesstaaten",
+"usa-bundesstaaten-quiz"
+],
+[
+"Seen der Welt",
+"seen-der-welt-quiz"
+],
+[
+"Seen der Erde",
+"seen-der-welt-quiz"
+],
+[
+"Inseln der Welt",
+"inseln-quiz"
+],
+[
+"Inseln der Erde",
+"inseln-quiz"
+],
+[
+"Ozeanen und Meeren",
+"ozeane-und-meere-quiz"
+],
+[
+"Weltmeeren",
+"ozeane-und-meere-quiz"
+],
+[
+"Wüsten der Erde",
+"wuesten-quiz"
+],
+[
+"Wüsten der Welt",
+"wuesten-quiz"
+],
+[
+"Vulkanen der Welt",
+"vulkane-quiz"
+],
+[
+"Vulkanen",
+"vulkane-quiz"
+],
+[
+"Wahrzeichen der Welt",
+"wahrzeichen-der-welt-quiz"
+],
+[
+"Währungen der Welt",
+"waehrungen-quiz"
+],
+[
+"Kfz-Kennzeichen-Quiz",
+"kfz-kennzeichen-quiz"
+],
+[
+"Kfz-Kennzeichen",
+"kfz-kennzeichen-quiz"
+],
+[
+"Nachbarländern Deutschlands",
+"nachbarlaender-deutschland-quiz"
+],
+[
+"Nachbarländer Deutschlands",
+"nachbarlaender-deutschland-quiz"
+],
+[
+"Superlativen der Erde",
+"superlative-der-erde-quiz"
+],
+[
+"Sprachen der Welt",
+"sprachen-der-welt-quiz"
+],
+[
+"Wahrzeichen Deutschlands",
+"wahrzeichen-deutschland-quiz"
+],
+[
+"schweres Geografie-Quiz",
+"schweres-geografie-quiz"
+],
+[
+"schweren Geografie-Quiz",
+"schweres-geografie-quiz"
+],
+[
+"Nord- und Ostsee",
+"nordsee-ostsee-quiz"
+],
+[
+"Europakarte-Quiz",
+"europakarte-quiz"
+],
+[
+"Europakarte",
+"europakarte-quiz"
+],
+[
+"Erdkunde-Quiz",
+"erdkunde-quiz"
+],
+[
+"Länder erraten",
+"laender-erraten-quiz"
+],
+[
+"Italien-Quiz",
+"italien-quiz"
+],
+[
+"Kanada-Quiz",
+"kanada-quiz"
+],
+[
+"Nationalparks in Deutschland",
+"nationalparks-deutschland-quiz"
+],
+[
+"Nationalparks Deutschlands",
+"nationalparks-deutschland-quiz"
+],
+[
+"deutschen Nationalparks",
+"nationalparks-deutschland-quiz"
+],
+[
+"Wasserfällen der Welt",
+"wasserfaelle-quiz"
+],
+[
+"Wasserfälle der Welt",
+"wasserfaelle-quiz"
+],
+[
+"Länderumrisse",
+"laenderumrisse-quiz"
+],
+[
+"Länderumrissen",
+"laenderumrisse-quiz"
+],
+[
+"Städten der Welt",
+"staedte-der-welt-quiz"
+],
+[
+"Städte der Welt",
+"staedte-der-welt-quiz"
+],
+[
+"Frankreich-Quiz",
+"frankreich-quiz"
+],
+[
+"Australien-Quiz",
+"australien-quiz"
+],
+[
+"Südamerika-Quiz",
+"suedamerika-quiz"
+],
+[
+"UNESCO-Welterbe",
+"unesco-welterbe-quiz"
+],
+[
+"Welterbeliste der UNESCO",
+"unesco-welterbe-quiz"
+],
+[
+"Arktis und Antarktis",
+"polargebiete-quiz"
+],
+[
+"Polargebieten",
+"polargebiete-quiz"
+],
+[
+"Weltkarte-Quiz",
+"weltkarte-quiz"
+],
+[
+"Städte erraten",
+"staedte-erraten-quiz"
+],
+[
+"Spanien-Quiz",
+"spanien-quiz"
+],
+[
+"Japan-Quiz",
+"japan-quiz"
+],
+[
+"Afrika-Quiz",
+"afrika-quiz"
+],
+[
+"Klima und Wetter",
+"klima-und-wetter-quiz"
+],
+[
+"Klimazonen",
+"klima-und-wetter-quiz"
+],
+[
+"Halbinseln der Welt",
+"halbinseln-quiz"
+],
+[
+"Flaggen Ozeaniens",
+"flaggen-ozeanien-quiz"
+],
+[
+"Ozeanien-Quiz",
+"ozeanien-quiz"
+],
+[
+"Großbritannien-Quiz",
+"grossbritannien-quiz"
+],
+[
+"China-Quiz",
+"china-quiz"
+],
+[
+"Skandinavien-Quiz",
+"skandinavien-quiz"
+],
+[
+"Nationalparks der Welt",
+"nationalparks-der-welt-quiz"
+],
+[
+"Alpen-Quiz",
+"alpen-quiz"
+],
+[
+"Wappen der Bundesländer",
+"wappen-bundeslaender-quiz"
+],
+[
+"Berlin-Quiz",
+"berlin-quiz"
+],
+[
+"Griechenland-Quiz",
+"griechenland-quiz"
+],
+[
+"Indien-Quiz",
+"indien-quiz"
+],
+[
+"Mittelamerika und der Karibik",
+"mittelamerika-karibik-quiz"
+],
+[
+"Mittelamerika und Karibik",
+"mittelamerika-karibik-quiz"
+],
+[
+"Regenwald-Quiz",
+"regenwald-quiz"
+],
+[
+"tropischen Regenwälder",
+"regenwald-quiz"
+],
+[
+"Nationalgerichte",
+"nationalgerichte-quiz"
+],
+[
+"Nationalgerichten",
+"nationalgerichte-quiz"
+],
+[
+"Landkreise-Quiz",
+"landkreise-quiz"
+],
+[
+"Landkreisen",
+"landkreise-quiz"
+],
+[
+"Bayern-Quiz",
+"bayern-quiz"
+],
+[
+"Türkei-Quiz",
+"tuerkei-quiz"
+],
+[
+"Russland-Quiz",
+"russland-quiz"
+],
+[
+"Asien-Quiz",
+"asien-quiz"
+],
+[
+"Nahen Osten",
+"naher-osten-quiz"
+],
+[
+"Naher Osten",
+"naher-osten-quiz"
+],
+[
+"Benelux-Quiz",
+"benelux-quiz"
+],
+[
+"Benelux-Länder",
+"benelux-quiz"
+],
+[
+"Benelux-Ländern",
+"benelux-quiz"
+],
+[
+"Geografie-Quiz für Senioren",
+"geografie-quiz-senioren"
+],
+[
+"Osteuropa-Quiz",
+"osteuropa-quiz"
+],
+[
+"Balkan-Quiz",
+"balkan-quiz"
+],
+[
+"Hamburg-Quiz",
+"hamburg-quiz"
+],
+[
+"Grenzen der Welt",
+"grenzen-quiz"
+],
+[
+"Weltreise-Quiz",
+"weltreise-quiz"
+],
+[
+"Nationalsymbole",
+"nationalsymbole-quiz"
+],
+[
+"Nationalsymbolen",
+"nationalsymbole-quiz"
+]
+]
+}
