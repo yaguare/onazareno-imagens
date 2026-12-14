@@ -16,9 +16,23 @@ add('horror-movies-quiz','horror movies','horror films'); add('movie-quotes-quiz
 add('80s-movies-quiz','1980s'); add('90s-movies-quiz','1990s'); add('sitcoms-quiz','sitcoms')
 add('titanic-quiz','Titanic')
 add('walter-white-quiz','Walter White'); add('jesse-pinkman-quiz','Jesse Pinkman')
+# tanda 2 (14 dic): series/franquicias y generales
+add('game-of-thrones-quiz','Game of Thrones'); add('how-i-met-your-mother-quiz','How I Met Your Mother')
+add('2000s-movies-quiz','2000s'); add('sci-fi-movies-quiz','sci-fi movies','science fiction films','science fiction movies')
+add('walking-dead-quiz','The Walking Dead','Walking Dead'); add('pirates-of-the-caribbean-quiz','Pirates of the Caribbean')
+add('big-bang-theory-quiz','The Big Bang Theory','Big Bang Theory'); add('godfather-quiz','The Godfather')
+add('action-movies-quiz','action movies','action films'); add('cartoons-quiz','cartoons')
+add('back-to-the-future-quiz','Back to the Future'); add('gilmore-girls-quiz','Gilmore Girls'); add('indiana-jones-quiz','Indiana Jones')
+add('romantic-comedies-quiz','romantic comedies','rom-coms'); add('70s-movies-quiz','1970s')
+add('supernatural-quiz','Supernatural'); add('fast-and-furious-quiz','Fast & Furious','Fast &amp; Furious','Fast and Furious')
+add('sopranos-quiz','The Sopranos','Sopranos'); add('shrek-quiz','Shrek')
+add('reality-tv-quiz','reality TV','reality shows'); add('movie-villains-quiz','movie villains')
+add('squid-game-quiz','Squid Game'); add('modern-family-quiz','Modern Family'); add('spider-man-quiz','Spider-Man')
+add('parks-and-recreation-quiz','Parks and Recreation'); add('musicals-quiz','musicals'); add('classic-movies-quiz','classic movies','classic films')
 # actors
-for n in ['Tom Hanks','Meryl Streep','Leonardo DiCaprio','Julia Roberts','Brad Pitt','Denzel Washington','Jennifer Lawrence','Tom Cruise','Robert De Niro','Angelina Jolie','Morgan Freeman','Sandra Bullock','Johnny Depp','Nicole Kidman','Harrison Ford','Kate Winslet','Keanu Reeves','Scarlett Johansson','Will Smith','Margot Robbie']:
+for n in ['Tom Hanks','Meryl Streep','Leonardo DiCaprio','Julia Roberts','Brad Pitt','Denzel Washington','Jennifer Lawrence','Tom Cruise','Robert De Niro','Angelina Jolie','Morgan Freeman','Sandra Bullock','Johnny Depp','Nicole Kidman','Harrison Ford','Kate Winslet','Keanu Reeves','Scarlett Johansson','Will Smith','Margot Robbie','Jennifer Aniston','Zendaya','George Clooney','Ryan Reynolds','Emma Stone','Dwayne Johnson','Al Pacino','Matt Damon','Anne Hathaway','Audrey Hepburn','Chris Hemsworth','Natalie Portman','Jack Nicholson','Halle Berry','Marilyn Monroe','Ryan Gosling','Viola Davis','Jim Carrey']:
     add(n.lower().replace(' ','-')+'-quiz',n)
+add('robert-downey-jr-quiz','Robert Downey Jr.'); add('timothee-chalamet-quiz','Timothée Chalamet','Timothee Chalamet')
 forms=[f for f,_ in E]; assert len(forms)==len(set(forms))
-json.dump({'version':'2026-12-14.2','sitio':'monoludic.com/us','tope':10,'entradas':E},open('monoludic-us.json','w'),ensure_ascii=False,indent=0)
+json.dump({'version':'2026-12-14.3','sitio':'monoludic.com/us','tope':10,'entradas':E},open('monoludic-us.json','w'),ensure_ascii=False,indent=0)
 print(len(E),len(set(s for _,s in E)))
