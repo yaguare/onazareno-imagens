@@ -1,5 +1,5 @@
 {
-"version": "2026-12-14.1",
+"version": "2026-12-14.2",
 "sitio": "monoludic.com/us",
 "tope": 10,
 "entradas": [
@@ -194,6 +194,14 @@
 [
 "Titanic",
 "titanic-quiz"
+],
+[
+"Walter White",
+"walter-white-quiz"
+],
+[
+"Jesse Pinkman",
+"jesse-pinkman-quiz"
 ],
 [
 "Tom Hanks",

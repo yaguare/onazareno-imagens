@@ -15,9 +15,10 @@ add('netflix-series-quiz','Netflix'); add('oscars-quiz','Academy Awards','Academ
 add('horror-movies-quiz','horror movies','horror films'); add('movie-quotes-quiz','movie quotes','famous lines')
 add('80s-movies-quiz','1980s'); add('90s-movies-quiz','1990s'); add('sitcoms-quiz','sitcoms')
 add('titanic-quiz','Titanic')
+add('walter-white-quiz','Walter White'); add('jesse-pinkman-quiz','Jesse Pinkman')
 # actors
 for n in ['Tom Hanks','Meryl Streep','Leonardo DiCaprio','Julia Roberts','Brad Pitt','Denzel Washington','Jennifer Lawrence','Tom Cruise','Robert De Niro','Angelina Jolie','Morgan Freeman','Sandra Bullock','Johnny Depp','Nicole Kidman','Harrison Ford','Kate Winslet','Keanu Reeves','Scarlett Johansson','Will Smith','Margot Robbie']:
     add(n.lower().replace(' ','-')+'-quiz',n)
 forms=[f for f,_ in E]; assert len(forms)==len(set(forms))
-json.dump({'version':'2026-12-14.1','sitio':'monoludic.com/us','tope':10,'entradas':E},open('monoludic-us.json','w'),ensure_ascii=False,indent=0)
+json.dump({'version':'2026-12-14.2','sitio':'monoludic.com/us','tope':10,'entradas':E},open('monoludic-us.json','w'),ensure_ascii=False,indent=0)
 print(len(E),len(set(s for _,s in E)))
