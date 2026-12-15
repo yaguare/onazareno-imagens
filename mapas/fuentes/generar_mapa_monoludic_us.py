@@ -40,10 +40,30 @@ add('mission-impossible-quiz','Mission: Impossible'); add('house-md-quiz','House
 add('fantasy-movies-quiz','fantasy movies','fantasy films'); add('movie-directors-quiz','movie directors','film directors')
 add('criminal-minds-quiz','Criminal Minds'); add('fresh-prince-quiz','The Fresh Prince of Bel-Air','Fresh Prince'); add('gossip-girl-quiz','Gossip Girl'); add('yellowstone-quiz','Yellowstone')
 add('2010s-movies-quiz','2010s'); add('movie-soundtracks-quiz','movie soundtracks','film scores')
+# tanda 4 (15 dic): series/franquicias y generales
+add('sex-and-the-city-quiz','Sex and the City'); add('ghostbusters-quiz','Ghostbusters'); add('the-mandalorian-quiz','The Mandalorian')
+add('ted-lasso-quiz','Ted Lasso'); add('the-lion-king-quiz','The Lion King'); add('the-last-of-us-quiz','The Last of Us')
+add('succession-quiz','Succession'); add('buffy-the-vampire-slayer-quiz','Buffy the Vampire Slayer'); add('golden-girls-quiz','The Golden Girls','Golden Girls')
+add('that-70s-show-quiz',"That '70s Show","That 70s Show"); add('disney-channel-quiz','Disney Channel'); add('stephen-king-movies-quiz','Stephen King')
+add('mean-girls-quiz','Mean Girls'); add('full-house-quiz','Full House')
+add('anime-quiz','anime'); add('comedy-movies-quiz','comedy movies','film comedies'); add('thriller-movies-quiz','thriller movies','thrillers')
+add('60s-movies-quiz','1960s'); add('animated-movies-quiz','animated movies','animated films'); add('movie-couples-quiz','movie couples','on-screen couples')
+add('cult-movies-quiz','cult movies','cult classics'); add('tv-dramas-quiz','TV dramas','television dramas')
+# tanda 5 (15 dic): series/franquicias y generales
+add('rick-and-morty-quiz','Rick and Morty'); add('80s-tv-shows-quiz','80s TV shows','1980s TV shows'); add('home-alone-quiz','Home Alone'); add('alien-quiz','Ellen Ripley','Alien franchise')
+add('heist-movies-quiz','heist movies','heist films'); add('mad-men-quiz','Mad Men','Don Draper')
+add('futurama-quiz','Futurama'); add('disney-princesses-quiz','Disney princesses','Disney princess'); add('wizard-of-oz-quiz','The Wizard of Oz','Wizard of Oz')
+add('better-call-saul-quiz','Better Call Saul','Saul Goodman'); add('disaster-movies-quiz','disaster movies','disaster films'); add('desperate-housewives-quiz','Desperate Housewives','Wisteria Lane')
+add('terminator-quiz','The Terminator','Terminator 2'); add('90s-tv-shows-quiz','90s TV shows','1990s TV shows'); add('glee-quiz','Glee'); add('top-gun-quiz','Top Gun')
+add('zombie-movies-quiz','zombie movies','zombie films'); add('the-wire-quiz','The Wire')
+add('men-in-black-quiz','Men in Black'); add('alfred-hitchcock-quiz','Alfred Hitchcock'); add('outlander-quiz','Outlander'); add('karate-kid-quiz','The Karate Kid','Karate Kid','Cobra Kai')
+add('spy-movies-quiz','spy movies','spy films'); add('house-of-the-dragon-quiz','House of the Dragon')
+add('john-wick-quiz','John Wick'); add('2000s-tv-shows-quiz','2000s TV shows'); add('new-girl-quiz','New Girl'); add('despicable-me-quiz','Despicable Me','Minions')
+add('quentin-tarantino-quiz','Quentin Tarantino','Tarantino'); add('dune-quiz','Dune: Part Two','Dune: Part Three','Frank Herbert','Arrakis')
 # actors
-for n in ['Tom Hanks','Meryl Streep','Leonardo DiCaprio','Julia Roberts','Brad Pitt','Denzel Washington','Jennifer Lawrence','Tom Cruise','Robert De Niro','Angelina Jolie','Morgan Freeman','Sandra Bullock','Johnny Depp','Nicole Kidman','Harrison Ford','Kate Winslet','Keanu Reeves','Scarlett Johansson','Will Smith','Margot Robbie','Jennifer Aniston','Zendaya','George Clooney','Ryan Reynolds','Emma Stone','Dwayne Johnson','Al Pacino','Matt Damon','Anne Hathaway','Audrey Hepburn','Chris Hemsworth','Natalie Portman','Jack Nicholson','Halle Berry','Marilyn Monroe','Ryan Gosling','Viola Davis','Jim Carrey','Robin Williams','Hugh Jackman','Cate Blanchett','Arnold Schwarzenegger','Emma Watson','Eddie Murphy','Keira Knightley','Sylvester Stallone','Cameron Diaz','Christian Bale','Charlize Theron','Anthony Hopkins','Reese Witherspoon','Adam Sandler','Pedro Pascal','Jackie Chan','Matthew McConaughey','Clint Eastwood','Jennifer Lopez']:
+for n in ['Tom Hanks','Meryl Streep','Leonardo DiCaprio','Julia Roberts','Brad Pitt','Denzel Washington','Jennifer Lawrence','Tom Cruise','Robert De Niro','Angelina Jolie','Morgan Freeman','Sandra Bullock','Johnny Depp','Nicole Kidman','Harrison Ford','Kate Winslet','Keanu Reeves','Scarlett Johansson','Will Smith','Margot Robbie','Jennifer Aniston','Zendaya','George Clooney','Ryan Reynolds','Emma Stone','Dwayne Johnson','Al Pacino','Matt Damon','Anne Hathaway','Audrey Hepburn','Chris Hemsworth','Natalie Portman','Jack Nicholson','Halle Berry','Marilyn Monroe','Ryan Gosling','Viola Davis','Jim Carrey','Robin Williams','Hugh Jackman','Cate Blanchett','Arnold Schwarzenegger','Emma Watson','Eddie Murphy','Keira Knightley','Sylvester Stallone','Cameron Diaz','Christian Bale','Charlize Theron','Anthony Hopkins','Reese Witherspoon','Adam Sandler','Pedro Pascal','Jackie Chan','Matthew McConaughey','Clint Eastwood','Jennifer Lopez','Bruce Willis','Meg Ryan','Bill Murray','Sigourney Weaver','Nicolas Cage','Jodie Foster','Jack Black','Drew Barrymore','Liam Neeson','Michelle Pfeiffer','Ben Stiller','Whoopi Goldberg','Paul Rudd','Jamie Lee Curtis','Mark Wahlberg','Melissa McCarthy','Chris Pratt','Hugh Grant','Jake Gyllenhaal','Kevin Hart','Will Ferrell','Amy Adams','Tom Hardy','Emily Blunt','John Travolta','Gwyneth Paltrow','Chris Evans','Kate Hudson','Kevin Costner','Jessica Chastain','Steve Carell','Kristen Stewart','Russell Crowe','Goldie Hawn','Tom Holland','Florence Pugh','Owen Wilson','Diane Keaton','Patrick Swayze','Jennifer Garner']:
     add(n.lower().replace(' ','-')+'-quiz',n)
 add('samuel-l-jackson-quiz','Samuel L. Jackson'); add('robert-downey-jr-quiz','Robert Downey Jr.'); add('timothee-chalamet-quiz','Timothée Chalamet','Timothee Chalamet')
 forms=[f for f,_ in E]; assert len(forms)==len(set(forms))
-json.dump({'version':'2026-12-15.1','sitio':'monoludic.com/us','tope':10,'entradas':E},open('monoludic-us.json','w'),ensure_ascii=False,indent=0)
+json.dump({'version':'2026-12-15.3','sitio':'monoludic.com/us','tope':10,'entradas':E},open('monoludic-us.json','w'),ensure_ascii=False,indent=0)
 print(len(E),len(set(s for _,s in E)))
