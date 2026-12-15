@@ -1,5 +1,5 @@
 {
-"version": "2026-12-14.3",
+"version": "2026-12-15.1",
 "sitio": "monoludic.com/us",
 "tope": 10,
 "entradas": [
@@ -356,6 +356,178 @@
 "classic-movies-quiz"
 ],
 [
+"Batman",
+"batman-quiz"
+],
+[
+"Toy Story",
+"toy-story-quiz"
+],
+[
+"The Crown",
+"the-crown-quiz"
+],
+[
+"Doctor Who",
+"doctor-who-quiz"
+],
+[
+"superhero movies",
+"superhero-movies-quiz"
+],
+[
+"superhero films",
+"superhero-movies-quiz"
+],
+[
+"westerns",
+"westerns-quiz"
+],
+[
+"Westerns",
+"westerns-quiz"
+],
+[
+"The Matrix",
+"the-matrix-quiz"
+],
+[
+"Wednesday Addams",
+"wednesday-quiz"
+],
+[
+"Dexter Morgan",
+"dexter-quiz"
+],
+[
+"Family Guy",
+"family-guy-quiz"
+],
+[
+"war movies",
+"war-movies-quiz"
+],
+[
+"war films",
+"war-movies-quiz"
+],
+[
+"teen movies",
+"teen-movies-quiz"
+],
+[
+"teen films",
+"teen-movies-quiz"
+],
+[
+"Rocky Balboa",
+"rocky-quiz"
+],
+[
+"Star Trek",
+"star-trek-quiz"
+],
+[
+"Bridgerton",
+"bridgerton-quiz"
+],
+[
+"The X-Files",
+"x-files-quiz"
+],
+[
+"X-Files",
+"x-files-quiz"
+],
+[
+"sports movies",
+"sports-movies-quiz"
+],
+[
+"sports films",
+"sports-movies-quiz"
+],
+[
+"crime shows",
+"crime-tv-shows-quiz"
+],
+[
+"crime dramas",
+"crime-tv-shows-quiz"
+],
+[
+"Mission: Impossible",
+"mission-impossible-quiz"
+],
+[
+"House M.D.",
+"house-md-quiz"
+],
+[
+"Gregory House",
+"house-md-quiz"
+],
+[
+"Peaky Blinders",
+"peaky-blinders-quiz"
+],
+[
+"SpongeBob SquarePants",
+"spongebob-quiz"
+],
+[
+"SpongeBob",
+"spongebob-quiz"
+],
+[
+"fantasy movies",
+"fantasy-movies-quiz"
+],
+[
+"fantasy films",
+"fantasy-movies-quiz"
+],
+[
+"movie directors",
+"movie-directors-quiz"
+],
+[
+"film directors",
+"movie-directors-quiz"
+],
+[
+"Criminal Minds",
+"criminal-minds-quiz"
+],
+[
+"The Fresh Prince of Bel-Air",
+"fresh-prince-quiz"
+],
+[
+"Fresh Prince",
+"fresh-prince-quiz"
+],
+[
+"Gossip Girl",
+"gossip-girl-quiz"
+],
+[
+"Yellowstone",
+"yellowstone-quiz"
+],
+[
+"2010s",
+"2010s-movies-quiz"
+],
+[
+"movie soundtracks",
+"movie-soundtracks-quiz"
+],
+[
+"film scores",
+"movie-soundtracks-quiz"
+],
+[
 "Tom Hanks",
 "tom-hanks-quiz"
 ],
@@ -506,6 +678,86 @@
 [
 "Jim Carrey",
 "jim-carrey-quiz"
+],
+[
+"Robin Williams",
+"robin-williams-quiz"
+],
+[
+"Hugh Jackman",
+"hugh-jackman-quiz"
+],
+[
+"Cate Blanchett",
+"cate-blanchett-quiz"
+],
+[
+"Arnold Schwarzenegger",
+"arnold-schwarzenegger-quiz"
+],
+[
+"Emma Watson",
+"emma-watson-quiz"
+],
+[
+"Eddie Murphy",
+"eddie-murphy-quiz"
+],
+[
+"Keira Knightley",
+"keira-knightley-quiz"
+],
+[
+"Sylvester Stallone",
+"sylvester-stallone-quiz"
+],
+[
+"Cameron Diaz",
+"cameron-diaz-quiz"
+],
+[
+"Christian Bale",
+"christian-bale-quiz"
+],
+[
+"Charlize Theron",
+"charlize-theron-quiz"
+],
+[
+"Anthony Hopkins",
+"anthony-hopkins-quiz"
+],
+[
+"Reese Witherspoon",
+"reese-witherspoon-quiz"
+],
+[
+"Adam Sandler",
+"adam-sandler-quiz"
+],
+[
+"Pedro Pascal",
+"pedro-pascal-quiz"
+],
+[
+"Jackie Chan",
+"jackie-chan-quiz"
+],
+[
+"Matthew McConaughey",
+"matthew-mcconaughey-quiz"
+],
+[
+"Clint Eastwood",
+"clint-eastwood-quiz"
+],
+[
+"Jennifer Lopez",
+"jennifer-lopez-quiz"
+],
+[
+"Samuel L. Jackson",
+"samuel-l-jackson-quiz"
 ],
 [
 "Robert Downey Jr.",
