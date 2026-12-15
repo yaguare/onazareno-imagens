@@ -1,5 +1,5 @@
 {
-"version": "2026-12-15.1",
+"version": "2026-12-15.2",
 "sitio": "monoludic.com/us",
 "tope": 10,
 "entradas": [
@@ -528,6 +528,126 @@
 "movie-soundtracks-quiz"
 ],
 [
+"Sex and the City",
+"sex-and-the-city-quiz"
+],
+[
+"Ghostbusters",
+"ghostbusters-quiz"
+],
+[
+"The Mandalorian",
+"the-mandalorian-quiz"
+],
+[
+"Ted Lasso",
+"ted-lasso-quiz"
+],
+[
+"The Lion King",
+"the-lion-king-quiz"
+],
+[
+"The Last of Us",
+"the-last-of-us-quiz"
+],
+[
+"Succession",
+"succession-quiz"
+],
+[
+"Buffy the Vampire Slayer",
+"buffy-the-vampire-slayer-quiz"
+],
+[
+"The Golden Girls",
+"golden-girls-quiz"
+],
+[
+"Golden Girls",
+"golden-girls-quiz"
+],
+[
+"That '70s Show",
+"that-70s-show-quiz"
+],
+[
+"That 70s Show",
+"that-70s-show-quiz"
+],
+[
+"Disney Channel",
+"disney-channel-quiz"
+],
+[
+"Stephen King",
+"stephen-king-movies-quiz"
+],
+[
+"Mean Girls",
+"mean-girls-quiz"
+],
+[
+"Full House",
+"full-house-quiz"
+],
+[
+"anime",
+"anime-quiz"
+],
+[
+"comedy movies",
+"comedy-movies-quiz"
+],
+[
+"film comedies",
+"comedy-movies-quiz"
+],
+[
+"thriller movies",
+"thriller-movies-quiz"
+],
+[
+"thrillers",
+"thriller-movies-quiz"
+],
+[
+"1960s",
+"60s-movies-quiz"
+],
+[
+"animated movies",
+"animated-movies-quiz"
+],
+[
+"animated films",
+"animated-movies-quiz"
+],
+[
+"movie couples",
+"movie-couples-quiz"
+],
+[
+"on-screen couples",
+"movie-couples-quiz"
+],
+[
+"cult movies",
+"cult-movies-quiz"
+],
+[
+"cult classics",
+"cult-movies-quiz"
+],
+[
+"TV dramas",
+"tv-dramas-quiz"
+],
+[
+"television dramas",
+"tv-dramas-quiz"
+],
+[
 "Tom Hanks",
 "tom-hanks-quiz"
 ],
@@ -754,6 +874,86 @@
 [
 "Jennifer Lopez",
 "jennifer-lopez-quiz"
+],
+[
+"Bruce Willis",
+"bruce-willis-quiz"
+],
+[
+"Meg Ryan",
+"meg-ryan-quiz"
+],
+[
+"Bill Murray",
+"bill-murray-quiz"
+],
+[
+"Sigourney Weaver",
+"sigourney-weaver-quiz"
+],
+[
+"Nicolas Cage",
+"nicolas-cage-quiz"
+],
+[
+"Jodie Foster",
+"jodie-foster-quiz"
+],
+[
+"Jack Black",
+"jack-black-quiz"
+],
+[
+"Drew Barrymore",
+"drew-barrymore-quiz"
+],
+[
+"Liam Neeson",
+"liam-neeson-quiz"
+],
+[
+"Michelle Pfeiffer",
+"michelle-pfeiffer-quiz"
+],
+[
+"Ben Stiller",
+"ben-stiller-quiz"
+],
+[
+"Whoopi Goldberg",
+"whoopi-goldberg-quiz"
+],
+[
+"Paul Rudd",
+"paul-rudd-quiz"
+],
+[
+"Jamie Lee Curtis",
+"jamie-lee-curtis-quiz"
+],
+[
+"Mark Wahlberg",
+"mark-wahlberg-quiz"
+],
+[
+"Melissa McCarthy",
+"melissa-mccarthy-quiz"
+],
+[
+"Chris Pratt",
+"chris-pratt-quiz"
+],
+[
+"Hugh Grant",
+"hugh-grant-quiz"
+],
+[
+"Jake Gyllenhaal",
+"jake-gyllenhaal-quiz"
+],
+[
+"Kevin Hart",
+"kevin-hart-quiz"
 ],
 [
 "Samuel L. Jackson",
