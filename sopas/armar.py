@@ -12,7 +12,8 @@ INV={}
 for f in glob.glob('/tmp/claude-tool-results/*/*.txt'):
     try: d=json.load(open(f))['data']
     except Exception: continue
-    for x in d.get('items',[]) if isinstance(d,dict) else []: INV[x['slug']]=re.sub(r'(: preguntas con respuestas| con respuestas?|: 100 preguntas para jugar|: ¿quién soy\?|: test de práctica.*)','',x['title'])
+    for x in d.get('items',[]) if isinstance(d,dict) else []:
+        if 'title' in x and 'slug' in x: INV[x['slug']]=re.sub(r'(: preguntas con respuestas| con respuestas?|: 100 preguntas para jugar|: ¿quién soy\?|: test de práctica.*)','',x['title'])
 MALAS='CULO PUTA PUTO TETA CACA PEDO COÑO POLLA PENE VERGA MIERD CONCHA PIJA JODE CAGA SEXO CHOTA NAZI FOLLA MARICA VAGINA ZORRA CHINGA CABRON PINCHE DICK'.split()
 IMG=json.load(open('img.json')) if os.path.exists('img.json') else {}
 it=[]
