@@ -181,6 +181,16 @@ FILAS = [
     ("sopa-de-letras-de-valores-la-amistad", ["sopa de letras de la amistad"]),
     ("sopa-de-letras-de-videojuegos-el-vocabulario-del-jugador", ["sopa de letras de videojuegos"]),
     ("sopa-de-letras-de-historia-el-imperio-romano", ["sopa de letras del Imperio romano"]),
+    # sexta tanda de sopas, 2026-12-21.8
+    ("sopa-de-letras-de-tecnologia-la-computadora", ["sopa de letras de tecnología", "sopa de letras de la computadora"]),
+    ("sopa-de-letras-de-dia-de-muertos-la-ofrenda", ["sopa de letras de Día de Muertos"]),
+    ("sopa-de-letras-de-animales-los-domesticos", ["sopa de letras de animales domésticos"]),
+    ("sopa-de-letras-de-la-biblia-el-hijo-prodigo", ["sopa de letras del hijo pródigo"]),
+    ("sopa-de-letras-en-ingles-los-meses-y-los-dias", ["sopa de letras de los meses y los días en inglés"]),
+    ("sopa-de-letras-de-paises-europa-y-sus-capitales", ["sopa de letras de Europa y sus capitales"]),
+    ("sopa-de-letras-de-educacion-fisica-ejercicios-y-calentamiento", ["sopa de letras de educación física"]),
+    ("sopa-de-letras-de-emociones-la-autoestima", ["sopa de letras de la autoestima"]),
+    ("sopa-de-letras-de-comidas-el-desayuno", ["sopa de letras del desayuno"]),
 ]
 
 
