@@ -69,7 +69,7 @@ json=J('posiciones y jugadas de fútbol','portero, defensa, lateral, volante, de
 intro=['Hay jugadas que tienen dueño, fecha y hasta partida de nacimiento. Esta <strong>sopa de letras de fútbol</strong> junta las posiciones del equipo con los lujos que se ensayan en el patio, normalmente cerca de una ventana.','El fácil es la alineación. El medio trae las jugadas que hacen gritar a la tribuna. En el difícil hay palabras de pizarra, de esas que el técnico repite y nadie admite no entender.'],
 h2='Cómo se hace cada una',lead='Instrucciones breves. Los resultados no están garantizados.',
 defs=D('''Chilena: de espaldas al arco, en el aire y con las piernas en tijera. Lo difícil es caer.
-Rabona: patear cruzando una pierna por detrás de la otra.
+Rabona: la pierna que patea pasa por detrás de la de apoyo. Sirve para no usar el pie malo.
 Panenka: un penal suave, picado y al medio, mientras el portero vuela a un costado.
 Caño: pasarla entre las piernas del rival. También es túnel, y duele más que un gol.
 Gambeta: esquivar a uno, a dos o a los que hagan falta. En otros países es regate o drible.
@@ -158,7 +158,7 @@ exc='Uno vuela, dos ponen huevos y otro casi no baja del árbol: dieciséis mam�
 json=J('los mamíferos','león, cebra, jirafa, elefante, conejo, ratón, mono, zorro, lobo, ciervo','murciélago, canguro, ornitorrinco, koala, perezoso, armadillo, hipopótamo, rinoceronte, erizo, castor, ardilla, camello, puercoespín, bisonte, mapache, musaraña','equidna, ocelote, wombat, suricata, tapir, chinchilla, oso hormiguero, zarigüeya, antílope, gacela, guepardo, babuino, orangután, pangolín, comadreja, glotón, mandril, lémur, dromedario, marsupial'),
 intro=['Tú también estás en este grupo, así que un poco de respeto. En esta <strong>sopa de letras de mamíferos</strong> buscas a la familia: los que tienen pelo, sangre caliente y una madre que da leche.','Los del nivel fácil salen en cualquier cuento. Entre los del medio hay parientes muy raros. Los del difícil te van a hacer abrir otra pestaña para ver qué cara tienen.'],
 h2='Dieciséis parientes, cada uno con lo suyo',lead='Un dato por animal.',
-defs=D('''Murciélago: el único mamífero que vuela de verdad. Los demás planean.
+defs=D('''Murciélago: es el que vuela en la familia. Hay ardillas que lo intentan, pero solo planean.
 Canguro: nace del tamaño de un frijol y termina de crecer en la bolsa.
 Ornitorrinco: pico de pato, cola de castor y huevos. Los primeros científicos que lo vieron pensaron que era una broma cosida.
 Koala: duerme hasta veinte horas, y sus huellas dactilares se parecen a las nuestras.
