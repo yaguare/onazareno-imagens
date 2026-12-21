@@ -171,6 +171,16 @@ FILAS = [
     ("sopa-de-letras-de-historia-el-antiguo-egipto", ["sopa de letras del antiguo Egipto"]),
     ("sopa-de-letras-de-deportes-el-atletismo", ["sopa de letras de atletismo"]),
     ("sopa-de-letras-de-derechos-humanos-los-derechos-de-los-ninos", ["sopa de letras de los derechos de los niños"]),
+    # quinta tanda de sopas, 2026-12-21.7
+    ("sopa-de-letras-de-halloween-monstruos-y-criaturas", ["sopa de letras de Halloween"]),
+    ("sopa-de-letras-de-animales-los-de-la-selva", ["sopa de letras de animales de la selva"]),
+    ("sopa-de-letras-en-ingles-las-frutas", ["sopa de letras de frutas en inglés"]),
+    ("sopa-de-letras-del-cuerpo-humano-el-sistema-digestivo", ["sopa de letras del sistema digestivo"]),
+    ("sopa-de-letras-de-la-biblia-el-libro-de-reyes", ["sopa de letras del libro de Reyes"]),
+    ("sopa-de-letras-de-comidas-postres-y-dulces", ["sopa de letras de postres y dulces"]),
+    ("sopa-de-letras-de-valores-la-amistad", ["sopa de letras de la amistad"]),
+    ("sopa-de-letras-de-videojuegos-el-vocabulario-del-jugador", ["sopa de letras de videojuegos"]),
+    ("sopa-de-letras-de-historia-el-imperio-romano", ["sopa de letras del Imperio romano"]),
 ]
 
 
