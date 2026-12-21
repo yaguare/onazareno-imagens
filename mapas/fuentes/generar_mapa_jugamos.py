@@ -150,6 +150,17 @@ FILAS = [
     ("sopa-de-letras-de-geografia", ["sopa de letras de geografía"]),
     ("sopa-de-letras-de-instrumentos-musicales", ["sopa de letras de instrumentos musicales"]),
     ("sopa-de-letras-de-profesiones-y-oficios", ["sopa de letras de profesiones y oficios"]),
+    # tercera tanda de sopas, 2026-12-21.5
+    ("sopa-de-letras-de-aves", ["sopa de letras de aves"]),
+    ("sopa-de-letras-de-la-creacion", ["sopa de letras de la creación"]),
+    ("sopa-de-letras-de-verbos-en-ingles", ["sopa de letras de verbos en inglés"]),
+    ("sopa-de-letras-de-cocina", ["sopa de letras de cocina"]),
+    ("sopa-de-letras-del-universo", ["sopa de letras del universo"]),
+    ("sopa-de-letras-de-primavera", ["sopa de letras de primavera"]),
+    ("sopa-de-letras-de-la-independencia-de-mexico", ["sopa de letras de la independencia de México"]),
+    ("sopa-de-letras-de-juegos-tradicionales", ["sopa de letras de juegos tradicionales"]),
+    ("sopa-de-letras-de-las-emociones", ["sopa de letras de las emociones"]),
+    ("sopa-de-letras-de-autos-y-senales-de-transito", ["sopa de letras de autos y señales de tránsito"]),
 ]
 
 
