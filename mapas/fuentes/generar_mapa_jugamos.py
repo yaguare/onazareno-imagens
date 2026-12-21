@@ -112,7 +112,7 @@ FILAS = [
     ("preguntas-de-fisica-sobre-la-electricidad-y-el-magnetismo", ["electricidad y magnetismo", "campo magnético"]),
     ("preguntas-de-biologia-sobre-genetica", ["genética", "ADN"]),
     ("preguntas-de-biologia-sobre-la-evolucion", ["evolución de las especies", "fósiles"]),
-    ("preguntas-de-biologia-sobre-los-hongos", ["hongos y microbios", "levadura"]),
+    ("preguntas-de-biologia-sobre-los-hongos", ["hongos y microbios"]),
     ("preguntas-de-quimica-organica", ["química orgánica"]),
     ("preguntas-de-quimica-sobre-el-agua", ["ciclo del agua"]),
     ("preguntas-de-quimica-sobre-los-metales", ["metales y aleaciones", "aleación"]),
