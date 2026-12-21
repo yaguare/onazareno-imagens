@@ -161,6 +161,16 @@ FILAS = [
     ("sopa-de-letras-de-juegos-tradicionales", ["sopa de letras de juegos tradicionales"]),
     ("sopa-de-letras-de-las-emociones", ["sopa de letras de las emociones"]),
     ("sopa-de-letras-de-autos-y-senales-de-transito", ["sopa de letras de autos y señales de tránsito"]),
+    # cuarta tanda de sopas (título = tópico: tema específico), 2026-12-21.6
+    ("sopa-de-letras-de-animales-insectos-del-jardin", ["sopa de letras de los insectos del jardín"]),
+    ("sopa-de-letras-de-la-biblia-los-milagros-de-jesus", ["sopa de letras de los milagros de Jesús"]),
+    ("sopa-de-letras-en-ingles-los-colores", ["sopa de letras de los colores en inglés"]),
+    ("sopa-de-letras-de-comida-mexicana-tacos-y-antojitos", ["sopa de letras de tacos y antojitos"]),
+    ("sopa-de-letras-del-medio-ambiente-el-cuidado-del-agua", ["sopa de letras del cuidado del agua"]),
+    ("sopa-de-letras-de-verano-un-dia-de-playa", ["sopa de letras de un día de playa"]),
+    ("sopa-de-letras-de-historia-el-antiguo-egipto", ["sopa de letras del antiguo Egipto"]),
+    ("sopa-de-letras-de-deportes-el-atletismo", ["sopa de letras de atletismo"]),
+    ("sopa-de-letras-de-derechos-humanos-los-derechos-de-los-ninos", ["sopa de letras de los derechos de los niños"]),
 ]
 
 
