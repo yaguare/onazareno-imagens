@@ -191,6 +191,25 @@ FILAS = [
     ("sopa-de-letras-de-educacion-fisica-ejercicios-y-calentamiento", ["sopa de letras de educación física"]),
     ("sopa-de-letras-de-emociones-la-autoestima", ["sopa de letras de la autoestima"]),
     ("sopa-de-letras-de-comidas-el-desayuno", ["sopa de letras del desayuno"]),
+    # séptima tanda de sopas (18), 2026-12-21.9
+    ("sopa-de-letras-del-cuerpo-humano-el-sistema-respiratorio", ["sopa de letras del sistema respiratorio"]),
+    ("sopa-de-letras-de-futbol-el-mundial", ["sopa de letras del Mundial"]),
+    ("sopa-de-letras-de-la-biblia-el-arca-de-noe", ["sopa de letras del arca de Noé"]),
+    ("sopa-de-letras-de-animales-los-del-mar", ["sopa de letras de animales del mar"]),
+    ("sopa-de-letras-en-ingles-la-familia", ["sopa de letras de la familia en inglés"]),
+    ("sopa-de-letras-de-flores-las-de-primavera", ["sopa de letras de flores"]),
+    ("sopa-de-letras-de-historia-la-revolucion-francesa", ["sopa de letras de la Revolución francesa"]),
+    ("sopa-de-letras-de-frutas-las-tropicales", ["sopa de letras de frutas tropicales"]),
+    ("sopa-de-letras-de-oficios-los-de-la-construccion", ["sopa de letras de la construcción"]),
+    ("sopa-de-letras-de-biologia-la-celula", ["sopa de letras de la célula"]),
+    ("sopa-de-letras-de-arte-la-pintura", ["sopa de letras de la pintura", "sopa de letras de arte"]),
+    ("sopa-de-letras-de-la-biblia-moises-y-el-exodo", ["sopa de letras de Moisés"]),
+    ("sopa-de-letras-de-animales-las-razas-de-perros", ["sopa de letras de perros", "sopa de letras de razas de perros"]),
+    ("sopa-de-letras-en-ingles-los-numeros", ["sopa de letras de los números en inglés"]),
+    ("sopa-de-letras-de-halloween-los-disfraces", ["sopa de letras de los disfraces"]),
+    ("sopa-de-letras-de-paises-america-del-sur-y-sus-capitales", ["sopa de letras de América del Sur"]),
+    ("sopa-de-letras-de-comida-mexicana-chiles-y-salsas", ["sopa de letras de chiles y salsas"]),
+    ("sopa-de-letras-de-valores-las-normas-de-convivencia", ["sopa de letras de las normas de convivencia"]),
 ]
 
 
