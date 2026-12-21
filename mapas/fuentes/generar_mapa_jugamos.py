@@ -62,6 +62,14 @@ FILAS = [
     # Siempre con "sopa de letras" en la forma: el tema suelto pertenece a los tests.
     ("sopa-de-letras-de-animales", ["sopa de letras de animales", "sopas de letras de animales"]),
     ("sopa-de-letras-de-la-biblia", ["sopa de letras de la Biblia", "sopas de letras de la Biblia", "sopa de letras bíblica"]),
+    ("sopa-de-letras-de-numeros", ["sopa de letras de números", "sopa de números"]),
+    ("sopa-de-letras-de-navidad", ["sopa de letras de Navidad"]),
+    ("sopa-de-letras-en-ingles", ["sopa de letras en inglés"]),
+    ("sopa-de-letras-de-comidas", ["sopa de letras de comidas"]),
+    ("sopa-de-letras-de-matematicas", ["sopa de letras de matemáticas"]),
+    ("sopa-de-letras-de-paises", ["sopa de letras de países"]),
+    ("sopa-de-letras-de-futbol", ["sopa de letras de fútbol"]),
+    ("sopa-de-letras-de-valores", ["sopa de letras de valores"]),
 ]
 
 
