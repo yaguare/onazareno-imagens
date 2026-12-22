@@ -190,7 +190,7 @@ intro=['El oso polar nunca se ha comido un pingüino. No por falta de ganas: viv
 h2='Cómo aguanta cada uno',lead='Norte es el Ártico y sur es la Antártida. No se mezclan casi nunca.',
 defs=D('''Oso polar: norte. Debajo del pelaje, que parece blanco, la piel es negra.
 Emperador: sur. El pingüino más grande. El macho pasa unos dos meses sin comer, con el huevo sobre las patas.
-Narval: norte. El cuerno de unicornio es un diente que atraviesa el labio y puede medir más de dos metros.
+Narval: norte. Lo que parece un cuerno de unicornio es un colmillo retorcido, de más de dos metros en algunos machos.
 Beluga: norte. Ballena blanca y charlatana. Los marineros la llamaban el canario del mar.
 Zorro ártico: norte. Blanco en invierno y pardo en verano.
 Buey almizclero: norte. Ante los lobos, la manada forma un círculo con las crías en el centro.

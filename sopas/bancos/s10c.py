@@ -107,7 +107,7 @@ Pimentón: pimiento seco y molido. Dulce, picante o ahumado.
 Vainilla: el fruto de una orquídea mexicana.
 Orégano: mejor seco que fresco, cosa rara entre las hierbas.
 Cilantro: para algunas personas sabe a jabón, y en parte es genético.
-Albahaca: se rompe con los dedos y se pone al final.
+Albahaca: con el calor se pone negra. Por eso entra en la olla a último momento.
 Achiote: semillas rojas que tiñen la cochinita pibil.
 Estragón: recuerda al anís. Los franceses lo ponen en la salsa bearnesa.
 Eneldo: el compañero del salmón y de los pepinillos.
@@ -177,7 +177,7 @@ Cronómetro: decide medallas por centésimas.'''),
 cuerpo=[('h','El hombre de las 28 medallas'),('p','Michael <strong>Phelps</strong> ganó 28 medallas olímpicas entre 2004 y 2016, 23 de ellas de oro. Ningún otro deportista se le acerca. En Pekín 2008 consiguió ocho oros en unos solos Juegos. Entre las mujeres, Katie <strong>Ledecky</strong> llegó a nueve oros en París 2024.'),
 ('h','Un estilo que nació de una trampa legal'),('p','En los años treinta, algunos especialistas en braza notaron que el reglamento no prohibía sacar los brazos por encima del agua. Iban más rápido y enfadaban a los demás. La solución fue separarlos: la mariposa se convirtió en estilo aparte en 1952 y debutó en los Juegos de 1956.'),
 ('h','Olas con medalla'),('p','El surf entró en el programa olímpico en Tokio 2020, que se disputó en 2021. Es un deporte de origen polinesio, y en Hawái lo practicaban los reyes. En la costa norte del Perú, los pescadores montan las olas desde hace siglos sobre caballitos de totora, embarcaciones hechas de junco.'),
-('h','Reglas para bañarse tranquilo'),('p','Nada donde haya <strong>socorrista</strong> y nunca a solas. Comprueba la profundidad antes de tirarte de cabeza. Si en el mar te arrastra una corriente, no luches contra ella: nada en paralelo a la playa hasta salir, y después vuelve.')],
+('h','Reglas para bañarse tranquilo'),('p','Nada donde haya <strong>socorrista</strong> y nunca a solas. Comprueba la profundidad antes de tirarte de cabeza. Cuando una corriente te aleje de la orilla, no intentes volver de frente: avanza hacia un costado, siguiendo la línea de la costa, y regresa cuando deje de tirar. Si no puedes, flota y pide ayuda.')],
 rel='El resto de las pruebas, con antorcha y ceremonia, está en la sopa de letras de los Juegos Olímpicos. Si solo quieres toalla, sombrilla y castillos de arena, ve a la sopa de letras de un día de playa. Y a los que nadan mejor que todos nosotros los tienes en la sopa de letras de animales del mar.',
 fr='Sécate las manos y responde:',tests=['preguntas-de-fisica-sobre-la-flotacion','oceanos-del-mundo','preguntas-de-quimica-sobre-el-agua','preguntas-de-anatomia-sobre-el-corazon'],
 faq=[('¿Cuáles son los cuatro estilos de natación?','Crol, espalda, braza y mariposa. En muchos países de América, a la braza se le dice pecho.'),('¿Cuánto mide una piscina olímpica?','Cincuenta metros de largo por veinticinco de ancho, con al menos dos de profundidad.'),('¿Natación sincronizada y artística son lo mismo?','Sí. El nombre oficial cambió a natación artística en 2017.')])

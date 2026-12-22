@@ -37,7 +37,7 @@ seo=('Sopa de letras del libro de Daniel para jugar gratis','Sopa de letras del 
 exc='Un foso, un horno y una mano que escribe en la pared: el libro de Daniel en dieciséis palabras, con su capítulo.',
 json=J('el libro de Daniel','Daniel, foso, leones, ángel, sueño, horno, fuego, oración, trono, ayuno','Nabucodonosor, Babilonia, Beltsasar, legumbres, Ananías, estatua, Sadrac, Mesac, Belsasar, pared, Darío, ventanas, Gabriel, púrpura, balanza, bestias','Abed nego, Misael, Azarías, Aspenaz, Melsar, Arioc, Joacim, caldeos, astrólogos, Uparsin, sátrapas, edicto, Susa, Ulai, Hidekel, macho cabrío, setenta semanas, Miguel, anciano, barro cocido'),
 intro=['A un muchacho lo arrancan de su ciudad, le cambian el nombre y le ofrecen la mejor mesa del palacio. Dice que no a la comida, con mucha educación. Ahí empieza esta <strong>sopa de letras de la Biblia</strong>, que termina con visiones que todavía se discuten.','Con la primera grilla repasas la historia que se cuenta a los niños. La segunda recorre los doce capítulos. La tercera es para quien distingue a Aspenaz de Arioc sin abrir el libro.'],
-h2='Capítulo por capítulo',lead='Citas del libro de Daniel, con la numeración de la Reina-Valera 1960.',
+h2='Capítulo por capítulo',lead='Todo sale del libro de Daniel, y los números son los de la Reina-Valera 1960.',
 defs=D('''Nabucodonosor: el rey que sitió Jerusalén y soñaba demasiado (1:1 y 2:1).
 Babilonia: la ciudad del destierro. Él presumía de haberla edificado (4:30).
 Beltsasar: el nombre nuevo que le pusieron a Daniel (1:7).
@@ -69,7 +69,7 @@ json=J('los animales de la sabana','león, cebra, jirafa, elefante, hiena, gacel
 intro=['Seis de la mañana, pasto alto y un silencio que no dura. En esta <strong>sopa de letras de animales</strong> vas de safari sin vacunas ni madrugón, y la cámara se queda en casa.','El recorrido corto pasa por los famosos. El de media jornada obliga a mirar entre los arbustos. El completo incluye parques, paisajes y al damán, que parece un conejillo de Indias y es pariente del elefante.'],
 h2='Cuaderno del guía',lead='Lo que conviene saber antes de bajar el vidrio.',
 defs=D('''Guepardo: roza los 100 kilómetros por hora, y se cansa enseguida. No ruge: maúlla y ronronea.
-Rinoceronte: ve muy mal y huele de maravilla. El cuerno es de queratina, lo mismo que tus uñas.
+Rinoceronte: ve muy mal y huele de maravilla. El cuerno no tiene hueso: es material de pelo y uñas, muy apretado.
 Hipopótamo: suda un líquido rojizo que le sirve de protector solar. Con el mal genio no hay crema que valga.
 Avestruz: no esconde la cabeza. Se agacha para dar vuelta a los huevos en el nido.
 Babuino: vive en tropas numerosas, con parientes, aliados y chismes.
