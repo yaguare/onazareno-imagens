@@ -37,7 +37,7 @@ seo=('Sopa de letras de la resurrección de Jesús, gratis','Sopa de letras de l
 exc='La piedra corrida, el jardín y el camino a Emaús: la mañana de Pascua en dieciséis palabras con su versículo.',
 json=J('la resurrección de Jesús','Jesús, piedra, tumba, ángel, cruz, vida, gozo, huerto, lienzo, Pedro','sepulcro, Magdalena, Arimatea, Emaús, Tomás, especias, sudario, hortelano, guardia, terremoto, relámpago, discípulos, tercer día, heridas, Galilea, pescado','resucitado, Cleofas, Nicodemo, Salomé, Getsemaní, Gólgota, centurión, ascensión, testigos, mirra, áloes, estadios, incrédulo, aposento, Raboni, Tiberias, clavos, costado, aleluya, Pentecostés'),
 intro=['Unas mujeres salen de casa cuando todavía está oscuro. Van preocupadas por una piedra que no podrán mover solas. Esta <strong>sopa de letras de la Biblia</strong> empieza ahí, en la madrugada del domingo de Pascua.','Para el primer nivel basta con haber oído la historia una vez. En el segundo están las personas y los objetos de cada escena. El tercero mezcla la semana entera, desde Getsemaní hasta Pentecostés.'],
-h2='Quién es quién y dónde leerlo',lead='Las referencias siguen la numeración de la Reina-Valera 1960.',
+h2='Quién es quién y dónde leerlo',lead='Capítulos y versículos, según la Reina-Valera 1960.',
 defs=D('''Sepulcro: nuevo y cavado en la roca (Mateo 27:60).
 Magdalena: lloraba junto a la entrada, y lo reconoció cuando la llamó por su nombre (Juan 20:11-16).
 Arimatea: el pueblo de José, el hombre rico que cedió la tumba (Mateo 27:57-60).
@@ -73,7 +73,7 @@ Ajolote: nunca termina de crecer. Conserva las branquias de bebé toda la vida y
 Geco: camina por el techo gracias a millones de pelitos microscópicos en los dedos.
 Tuátara: vive solo en Nueva Zelanda. No es un lagarto, sino el último de una familia antiquísima.
 Basilisco: corre sobre la superficie de los ríos con las patas de atrás. Tiene que ir rápido, eso sí.
-Anaconda: la verde es la serpiente más pesada que existe. Prefiere el agua.
+Anaconda: ninguna serpiente pesa tanto como la verde. Pasa casi todo el día en el agua.
 Víbora: guarda los colmillos plegados y los despliega al morder.
 Cascabel: avisa antes de atacar. Hay que tomárselo como un gesto de cortesía.
 Lagartija: suelta la cola para escapar, y la cola se queda moviéndose sola.
@@ -210,4 +210,4 @@ cuerpo=[('h','La papa que había que robar'),('p','Nació en los Andes, donde to
 ('h','Empieza con una maceta'),('p','El rábano y la lechuga son los más agradecidos. Necesitan un recipiente con agujeros, tierra con <strong>abono</strong> y unas horas de sol. El <strong>espantapájaros</strong>, en un balcón, es opcional.')],
 rel='Para la mitad dulce de la canasta juega la sopa de letras de frutas y verduras. Los que ayudan a la planta, y los que se la comen, están en la sopa de letras de los insectos del jardín. Y cuando llegue la hora del plato, abre la sopa de letras de alimentos saludables.',
 fr='Debajo de la tierra también hay preguntas:',tests=['preguntas-de-biologia-sobre-las-plantas','preguntas-de-quimica-sobre-el-agua','preguntas-de-biologia-sobre-los-hongos','preguntas-de-biologia'],
-faq=[('¿Verdura y hortaliza son lo mismo?','En la vida diaria se usan igual. En sentido estricto, hortaliza es todo lo que se cultiva en la huerta, y verdura, la parte verde.'),('¿Las zanahorias siempre fueron naranjas?','No. Las primeras que se cultivaron eran moradas y amarillas. La naranja se popularizó en Europa hacia el siglo XVII.'),('¿Qué se puede sembrar sin jardín?','Lechuga, rábano, acelga, cilantro y albahaca crecen bien en maceta, siempre que reciban luz.')])
+faq=[('¿Verdura y hortaliza son lo mismo?','En la vida diaria se usan igual. En sentido estricto, hortaliza es todo lo que se cultiva en la huerta, y verdura, la parte verde.'),('¿La calabaza y el pepino son parientes?','Sí. También el calabacín, el chayote, el melón y la sandía. Todos son de la familia de las cucurbitáceas.'),('¿Qué se puede sembrar sin jardín?','Lechuga, rábano, acelga, cilantro y albahaca crecen bien en maceta, siempre que reciban luz.')])
