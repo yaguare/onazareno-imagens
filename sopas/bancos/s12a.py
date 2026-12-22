@@ -70,7 +70,7 @@ intro=['Entras al bosque y se hace silencio. No es que esté vacío: es que te o
 h2='Quién hizo ese ruido',lead='Una pista para reconocer a cada uno.',
 defs=D('''Carpintero: golpea el tronco unas veinte veces por segundo y no le duele la cabeza.
 Mapache: lleva antifaz y tiene manos muy hábiles. Los cubos de basura no son problema.
-Castor: sus dientes son anaranjados porque el esmalte tiene hierro.
+Castor: tala con los dientes, que son de color naranja y no dejan de crecer.
 Lince: orejas con pincel y cola corta. Lo normal es no verlo nunca.
 Marmota: silba para avisar del peligro y duerme medio año.
 Venado: levanta la cola blanca al huir, como quien agita un pañuelo.
@@ -158,7 +158,7 @@ exc='Todo lo que sube, baja o se mete en el mar: dieciséis formas del relieve c
 json=J('las formas del relieve','montaña, valle, llanura, colina, playa, volcán, isla, cueva, cabo, cerro','cordillera, meseta, altiplano, península, acantilado, cañón, archipiélago, delta, bahía, istmo, golfo, depresión, desfiladero, duna, fiordo, ladera','cráter, caldera, páramo, tómbolo, albufera, marisma, atolón, arrecife, estuario, piedemonte, barranco, cuenca, falla, erosión, sedimento, quebrada, cumbre, collado, tectónica, dorsal'),
 intro=['Pasa la mano por un mapa de los que tienen relieve. Los Andes raspan, la Pampa es lisa y en Noruega se te engancha el dedo en la costa. Esta <strong>sopa de letras de geografía</strong> es ese mapa hecho palabras.','En el nivel fácil está lo que dibuja cualquiera: un cerro, una playa, una isla. El medio pone nombre a las formas que has visto desde la ventanilla del autobús. El difícil es de botas y brújula.'],
 h2='Cada forma, con su ejemplo',lead='La definición corta y un lugar donde verla.',
-defs=D('''Cordillera: montañas en fila. La de los Andes es la más larga sobre tierra firme.
+defs=D('''Cordillera: montañas en fila. Los Andes ganan en longitud a todas las que se ven desde tierra.
 Meseta: una llanura que subió de piso. Madrid está en una.
 Altiplano: meseta entre montañas. La de Bolivia y Perú pasa de los 3.500 metros.
 Península: tierra con agua por casi todos lados. Yucatán, por ejemplo.
@@ -186,7 +186,7 @@ S['quesos']=dict(titulo='Sopa de letras de comidas: los quesos',slug='sopa-de-le
 seo=('Sopa de letras de quesos para jugar gratis online','Sopa de letras de quesos gratis: manchego, Oaxaca, gouda, halloumi y más, con la historia de cada uno y tres niveles.','sopa de letras de quesos, sopa de letras de comidas, sopa de letras de alimentos'),
 exc='Una tabla con dieciséis quesos, de Cotija a Chipre, y lo que conviene saber antes de cortarlos.',
 json=J('los quesos','queso, leche, vaca, cabra, oveja, corteza, brie, fundido, fresco, azul','mozzarella, parmesano, manchego, cheddar, gouda, provolone, camembert, emmental, gruyer, feta, roquefort, ricota, Cotija, Oaxaca, panela, halloumi','cuajo, suero, cuajada, moho, maduración, salmuera, Cabrales, Torta del Casar, Idiazábal, Mahón, burrata, mascarpone, gorgonzola, pecorino, raclette, fondue, quesillo, Chihuahua, reblochon, stilton'),
-intro=['Leche, un poco de cuajo, sal y tiempo. Con cuatro cosas la humanidad ha hecho miles de quesos, y todavía discute cuál es el mejor. Esta <strong>sopa de letras de comidas</strong> no toma partido, pero abre el apetito.','El nivel fácil es la lista de la compra. El medio, la tabla completa. El difícil huele: hay mohos, cuevas y un par de nombres españoles que se comen con cuchara.'],
+intro=['Leche, un poco de cuajo, sal y tiempo. Con cuatro cosas la humanidad ha hecho miles de quesos, y todavía discute cuál es el mejor. Esta <strong>sopa de letras de comidas</strong> no toma partido, pero abre el apetito.','El nivel fácil cabe en la puerta de la nevera. El medio, la tabla completa. El difícil huele: hay mohos, cuevas y un par de nombres españoles que se comen con cuchara.'],
 h2='La tabla, pieza por pieza',lead='De dónde viene cada uno y a qué sabe la historia.',
 defs=D('''Mozzarella: se estira en agua caliente hasta que hace hebras. Nació cerca de Nápoles.
 Parmesano: el auténtico madura al menos doce meses. Cada rueda ronda los 40 kilos.

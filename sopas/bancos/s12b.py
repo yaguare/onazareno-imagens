@@ -103,7 +103,7 @@ Historia: foto o video que se borra a las 24 horas. En teoría.
 Mensaje: privado, salvo que alguien haga una captura.
 Notificación: el puntito rojo. Está diseñado para que no lo aguantes.
 Privacidad: los ajustes que nadie abre y que todos deberían abrir hoy.
-Contraseña: larga, distinta en cada sitio y nunca el nombre del perro.
+Contraseña: el nombre del perro no sirve. Una frase de cuatro palabras sin relación, sí.
 Contacto: alguien que está en tu lista y a veces en tu vida.
 Compartir: pasar algo a otros. Mejor si antes lo leíste entero.
 Publicación: lo que subes. También «post».
@@ -208,4 +208,4 @@ cuerpo=[('h','El fraude que era verdad'),('p','Cuando llegó a Londres la primer
 ('h','El que falta'),('p','El tilacino, o tigre de <strong>Tasmania</strong>, tenía rayas en el lomo y bolsa como un canguro. El último conocido murió en el zoológico de Hobart en septiembre de 1936. Su especie había recibido protección legal apenas dos meses antes.')],
 rel='De paseo por el vecindario, con sus islas y sus banderas, está la sopa de letras de Oceanía y sus capitales. Los que comparten agua con el dugongo nadan en la sopa de letras de animales del mar. Y más bichos de sangre fría hay en la sopa de letras de reptiles.',
 fr='Sin salir de la bolsa, contesta:',tests=['paises-de-oceania','preguntas-de-biologia-sobre-los-animales','preguntas-de-biologia-sobre-la-evolucion','islas-y-archipielagos'],
-faq=[('¿Qué es un marsupial?','Un mamífero cuya cría nace muy poco desarrollada y termina de crecer agarrada a la madre, casi siempre en una bolsa.'),('¿El koala es un oso?','No. Es un marsupial, y su pariente más cercano es el wombat. Duerme hasta veinte horas al día porque el eucalipto da muy poca energía.'),('¿Qué mamíferos ponen huevos?','Solo cinco especies: el ornitorrinco y cuatro equidnas. Viven en Australia y en Nueva Guinea.')])
+faq=[('¿Qué es un marsupial?','Un mamífero que nace a medio hacer, del tamaño de una judía o menos, y se termina de formar mamando dentro de la bolsa. No todos la tienen: al numbat le falta.'),('¿El koala es un oso?','No. Es un marsupial, y su pariente más cercano es el wombat. Duerme hasta veinte horas al día porque el eucalipto da muy poca energía.'),('¿Qué mamíferos ponen huevos?','Solo cinco especies: el ornitorrinco y cuatro equidnas. Viven en Australia y en Nueva Guinea.')])
