@@ -179,7 +179,8 @@ FILAS = [
     ("Betel en la Biblia", ["Betel"]),
     ("Nínive en la Biblia", ["Nínive"]),
     ("Lo que dijo Jesús sobre el reino de Dios", ["lo que dijo Jesús sobre el reino"]),
-    ("El sermón del monte: resumen y enseñanza (Mateo 5-7)", ["sermón del monte"]),
+    # El post (ID 567) se titula «El sermón del monte o de la montaña: …» desde el 1/1/2027; aquí queda el título viejo porque de él sale el slug.
+    ("El sermón del monte: resumen y enseñanza (Mateo 5-7)", ["sermón del monte", "sermón de la montaña"]),
     ("Lo que dijo Jesús sobre la fe", ["lo que dijo Jesús sobre la fe"]),
     ("«Venid a mí todos los que estáis trabajados y cargados» (Mateo 11:28-30)", ["trabajados y cargados"]),
     ("Lo que dijo Jesús sobre el dinero", ["lo que dijo Jesús sobre el dinero"]),
